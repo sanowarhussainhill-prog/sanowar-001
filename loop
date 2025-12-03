@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+int main() {
+    int n, num;
+    int largest, smallest;
+
+    printf("How many numbers? ");
+    scanf("%d", &n);
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    largest = smallest = num;
+
+    for(int i = 1; i < n; i++) {
+        printf("Enter a number: ");
+        scanf("%d", &num);
+
+        if(num > largest)
+            largest = num;
+
+        if(num < smallest)
+            smallest = num;
+    }
+
+    printf("Largest = %d\n", largest);
+    printf("Smallest = %d\n", smallest);
+
+    return 0;
+}
